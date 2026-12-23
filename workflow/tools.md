@@ -4,7 +4,8 @@ The working toolkit behind the clips in this portfolio. Everything listed here i
 
 ## Editing
 
-- **CapCut** — main editor for 9:16 shorts: cuts, caption design, pacing, colour grade, keyframed push-ins.
+- **CapCut** — main editor for 9:16 shorts: cuts, caption design, pacing, colour grade, keyframed push-ins. Both selected portfolio clips were made in CapCut.
+- **VN** — editor.
 
 ## B-roll sources
 

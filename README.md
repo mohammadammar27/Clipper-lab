@@ -11,15 +11,15 @@ This repository is my working portfolio: each clip gets a breakdown page showing
 
 | Clip | Link | What it proves |
 |---|---|---|
-| [Zoomcar had demand. It still lost money.](clips/zoomcar-unit-economics.md) | Link added after review | Moment-finding, numbers clarity, cinematic restraint |
-| 75 million users. Almost no revenue. | Link added after review | Consistency of style, story structure across different material |
+| [Zoomcar had demand. It still lost money.](clips/zoomcar-unit-economics.md) | [Watch (unlisted)](https://youtube.com/shorts/7POJV05yGzk) | Moment-finding, numbers clarity, cinematic restraint |
+| 75 million users. Almost no revenue. | [Watch (unlisted)](https://youtube.com/shorts/Y8R5nngXoR4) | Consistency of style, story structure across different material |
 | Free users are not a business (planned AI B-roll piece) | Link added after review | Prompt-led B-roll, in progress |
 
-Clip links are added only after each cut passes review, so nothing here is a placeholder dressed up as finished work.
+Both clips passed final review; watch links are unlisted YouTube, shared for portfolio review.
 
 ## How I work
 
-- **Editing:** CapCut — 9:16 shorts, caption design, pacing, colour
+- **Editing:** CapCut and VN — 9:16 shorts, caption design, pacing, colour (both selected clips were made in CapCut)
 - **AI tool in practice:** Caption-X for generating SRT caption files; stock sourcing notes (Pexels, Pixabay, Unsplash), blend-mode and chroma-key compositing
 - **Sound:** sound design from BBC Sound Effects and similar libraries
 - **Process:** find the moment → cut for the idea → fix every name and number in captions by hand → taste pass → export

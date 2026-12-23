@@ -1,6 +1,6 @@
 # Zoomcar had demand. It still lost money.
 
-**Watch:** Link added after review
+**Watch:** [Unlisted YouTube](https://youtube.com/shorts/7POJV05yGzk)
 **Format:** 28–35 seconds, 9:16
 **Source:** Figuring Out with Raj Shamani, FO598 — Varun Jha on scaling major startups, chapter "Why Zoomcar Struggled Despite Demand" from 52:06 ([episode](https://www.youtube.com/watch?v=jrb8kR-Uw7c))
 
